@@ -9,8 +9,14 @@ class Solution {
     }
     public void solve(List<List<Integer>>ans,List<Integer>curr,int []nums,int i){
         if(i==nums.length){
-            ans.add(new ArrayList<>(curr));
-            return;
+            // ans.add(new ArrayList<>(curr));
+            // return;
+            List<Integer>temp= new ArrayList<>();
+            for(int ele :curr){
+                temp.add(ele);
+            }
+            ans.add(temp);
+            return ;
         }
         curr.add(nums[i]);
         solve(ans,curr,nums,i+1);
