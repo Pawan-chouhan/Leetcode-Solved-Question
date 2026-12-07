@@ -9,6 +9,7 @@
 | [0027-remove-element](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0042-trapping-rain-water) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0142-linked-list-cycle-ii) |
@@ -279,8 +281,21 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0090-subsets-ii) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
