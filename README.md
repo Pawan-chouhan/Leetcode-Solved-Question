@@ -18,6 +18,7 @@
 | [0053-maximum-subarray](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -166,6 +167,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0079-word-search) |
 | [0409-longest-palindrome](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0409-longest-palindrome) |
 | [0451-sort-characters-by-frequency](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0451-sort-characters-by-frequency) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -287,11 +289,13 @@
 | [0046-permutations](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0090-subsets-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0079-word-search) |
 ## Algorithm X
 |  |
 | ------- |
@@ -301,4 +305,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0037-sudoku-solver) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
