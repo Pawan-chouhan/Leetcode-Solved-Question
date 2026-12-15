@@ -14,10 +14,10 @@ class Solution {
 
         if (p.val != q.val) return false;
 
-        boolean outer = solve(p.left, q.right);
+        boolean left = solve(p.left, q.right);
 
-        boolean inner = solve(p.right, q.left);
+        boolean right = solve(p.right, q.left);
 
-        return outer && inner;
+        return left && right;
     }
 }
