@@ -6,17 +6,17 @@ class Solution {
         return solve(root.left, root.right);
     }
 
-    public boolean solve(TreeNode left, TreeNode right) {
+    public boolean solve(TreeNode p, TreeNode q) {
 
-        if (left == null && right == null) return true;
+        if (p == null && q == null) return true;
 
-        if (left == null || right == null) return false;
+        if (p == null || q == null) return false;
 
-        if (left.val != right.val) return false;
+        if (p.val != q.val) return false;
 
-        boolean outer = solve(left.left, right.right);
+        boolean outer = solve(p.left, q.right);
 
-        boolean inner = solve(left.right, right.left);
+        boolean inner = solve(p.right, q.left);
 
         return outer && inner;
     }
