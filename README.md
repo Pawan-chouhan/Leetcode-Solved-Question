@@ -317,6 +317,7 @@
 | [0112-path-sum](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0543-diameter-of-binary-tree](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0543-diameter-of-binary-tree) |
 ## Tree
 |  |
 | ------- |
@@ -327,6 +328,7 @@
 | [0112-path-sum](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0543-diameter-of-binary-tree](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -346,4 +348,9 @@
 | [0112-path-sum](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0543-diameter-of-binary-tree](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0543-diameter-of-binary-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Pawan-chouhan/Leetcode-Solved-Question/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
