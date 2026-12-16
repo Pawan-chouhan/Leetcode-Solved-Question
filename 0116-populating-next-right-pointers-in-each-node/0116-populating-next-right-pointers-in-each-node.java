@@ -25,9 +25,10 @@ class Solution {
     public Node connect(Node root) {
         Queue<Node>q= new LinkedList<>();
         q.offer(root);
-         Node prev=null;
+        //  Node prev=null;
         while(!q.isEmpty()){
             if(root==null)return null;
+             Node prev=null;
            
             int size=q.size();
             for(int i=0;i<size;i++){
@@ -38,7 +39,7 @@ class Solution {
                 if(temp.left !=null)q.offer(temp.left);
                 if(temp.right !=null)q.offer(temp.right);
             }
-            prev=null;
+            
         }
         return root;
     }
